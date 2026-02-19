@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OkWow - Cash Rewards & Prizes | Claim Your Reward Today</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .slide-in {
+            animation: slideIn 1s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .glow {
+            box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+        }
+        
+        .live-indicator {
+            position: relative;
+        }
+        
+        .live-indicator::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -15px;
+            width: 8px;
+            height: 8px;
+            background-color: #22c55e;
+            border-radius: 50%;
+            transform: translateY(-50%);
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        
+        .countdown {
+            background: linear-gradient(45deg, #ef4444, #dc2626);
+            animation: pulse 1s infinite;
+        }
+        
+        .transaction-item {
+            animation: slideInRight 0.5s ease-out;
+        }
+        
+        @keyframes slideInRight {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .star-rating {
+            color: #fbbf24;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .bg-pattern {
+            background-image: 
+                radial-gradient(circle at 25px 25px, rgba(255,255,255,.2) 2px, transparent 0),
+                radial-gradient(circle at 75px 75px, rgba(255,255,255,.1) 2px, transparent 0);
+            background-size: 100px 100px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-purple-600">
+                            <i class="fas fa-coins mr-2"></i>OkWow
+                        </h1>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="live-indicator text-green-500 font-semibold">
+                        <i class="fas fa-circle text-xs mr-1"></i>LIVE
+                    </div>
+                    <div class="text-sm text-gray-600">
+                        <i class="fas fa-users mr-1"></i>12,847 Active Users
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-12 gradient-bg bg-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 slide-in">
+                    🎉 CLAIM YOUR CASH REWARDS! 💰
+                </h1>
+                <p class="text-xl text-white mb-8 slide-in">
+                    Limited Time Offers - Get Up To $1000 Cash Rewards!
+                </p>
+                <div class="floating">
+                    <img src="https://cdn1.genspark.ai/user-upload-image/5_generated/0c6c2b65-d213-48be-b3db-81dd36939b25" 
+                         alt="Cash Rewards Hero" 
+                         class="mx-auto rounded-2xl shadow-2xl max-w-4xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live User Status -->
+    <section class="py-8 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center items-center space-x-8 text-center">
+                <div class="mb-4">
+                    <div class="text-3xl font-bold text-green-500">
+                        <i class="fas fa-check-circle mr-2"></i>12,847
+                    </div>
+                    <div class="text-gray-600">Active Users Online</div>
+                </div>
+                <div class="mb-4">
+                    <div class="text-3xl font-bold text-blue-500">
+                        <i class="fas fa-money-bill-wave mr-2"></i>$2.4M
+                    </div>
+                    <div class="text-gray-600">Total Rewards Claimed</div>
+                </div>
+                <div class="mb-4">
+                    <div class="text-3xl font-bold text-purple-500">
+                        <i class="fas fa-trophy mr-2"></i>98.7%
+                    </div>
+                    <div class="text-gray-600">Success Rate</div>
+                </div>
+                <div class="mb-4">
+                    <div class="text-3xl font-bold text-orange-500 live-indicator">
+                        <i class="fas fa-bolt mr-2"></i>LIVE
+                    </div>
+                    <div class="text-gray-600">Real-Time Rewards</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Limited Time Offers -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <img src="https://cdn1.genspark.ai/user-upload-image/5_generated/226e4dc7-f78b-4bf8-a0f9-720edce3b04c" 
+                     alt="Limited Time Offers" 
+                     class="mx-auto rounded-2xl shadow-2xl max-w-4xl w-full mb-8">
+                
+                <div class="countdown text-white text-center py-4 px-8 rounded-lg inline-block mb-8">
+                    <h2 class="text-2xl font-bold mb-2">⏰ LIMITED TIME OFFER ENDS IN:</h2>
+                    <div id="countdown-timer" class="text-3xl font-bold">
+                        <span id="hours">23</span>h 
+                        <span id="minutes">45</span>m 
+                        <span id="seconds">30</span>s
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Offer Cards -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 hover-scale glow">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">💵</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Cash App $1000</h3>
+                        <p class="text-gray-600 mb-6">Instant cash reward to your account</p>
+                        <div class="text-4xl font-bold text-green-500 mb-6">$Cash App $1000</div>
+                        <a href="https://www.aplfb8trk.com/KD2189J/CJNCZSR/?sub1=CPA" 
+                           class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 pulse-animation">
+                            🎯 CLAIM REWARD
+                        </a>
+                        <div class="mt-4 text-sm text-orange-500 font-semibold">
+                            ⚡ 847 people claiming right now!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 hover-scale glow">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">💰</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Walmart $$1000</h3>
+                        <p class="text-gray-600 mb-6">Premium cash reward bonus</p>
+                        <div class="text-4xl font-bold text-green-500 mb-6">$Walmart $1000</div>
+                        <a href="https://www.aplfb8trk.com/KD2189J/CJJ7BLZ/?sub1=Walmart" 
+                           class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 pulse-animation">
+                            🚀 CLAIM REWARD
+                        </a>
+                        <div class="mt-4 text-sm text-orange-500 font-semibold">
+                            ⚡ 1,234 people claiming right now!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 hover-scale glow">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">💎</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Cash App $850</h3>
+                        <p class="text-gray-600 mb-6">VIP exclusive cash reward</p>
+                        <div class="text-4xl font-bold text-green-500 mb-6">$850</div>
+                        <a href="https://usinstitute.netlify.app/" 
+                           class="bg-purple-500 hover:bg-purple-600 text-white font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 pulse-animation">
+                            ⭐ CLAIM REWARD
+                        </a>
+                        <div class="mt-4 text-sm text-orange-500 font-semibold">
+                            ⚡ 692 people claiming right now!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 hover-scale glow">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🏆</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Dollar General $1000</h3>
+                        <p class="text-gray-600 mb-6">Ultimate jackpot reward</p>
+                        <div class="text-4xl font-bold text-green-500 mb-6">$1000</div>
+                        <a href="https://www.aplfb8trk.com/KD2189J/CJKL7CK/?sub1=Dollar" 
+                           class="bg-red-500 hover:bg-red-600 text-white font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 pulse-animation">
+                            🔥 CLAIM REWARD
+                        </a>
+                        <div class="mt-4 text-sm text-orange-500 font-semibold">
+                            ⚡ 1,567 people claiming right now!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 hover-scale glow">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🚢</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Aldi $750</h3>
+                        <p class="text-gray-600 mb-6">Luxury cruise vacation package</p>
+                        <div class="text-4xl font-bold text-green-500 mb-6">$750</div>
+                        <a href="https://www.aplfb8trk.com/KD2189J/CJM1446/?sub1=Aldi" 
+                           class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 pulse-animation">
+                            ⚓ CLAIM REWARD
+                        </a>
+                        <div class="mt-4 text-sm text-orange-500 font-semibold">
+                            ⚡ 423 people claiming right now!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl shadow-xl p-8 hover-scale">
+                    <div class="text-center text-white">
+                        <div class="text-6xl mb-4">🎁</div>
+                        <h3 class="text-2xl font-bold mb-2">BONUS SURPRISE</h3>
+                        <p class="mb-6">Mystery reward waiting for you!</p>
+                        <div class="text-4xl font-bold mb-6">???</div>
+                        <a href="https://usinstitute.netlify.app/" 
+                           class="bg-white text-orange-500 font-bold py-4 px-8 rounded-full w-full inline-block transition duration-300 hover:bg-gray-100">
+                            🎲 DISCOVER NOW
+                        </a>
+                        <div class="mt-4 text-sm font-semibold">
+                            ⚡ 892 people discovering right now!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Transaction History -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    📊 Live Transaction History
+                </h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    Real-time rewards being claimed by users worldwide
+                </p>
+                <img src="https://cdn1.genspark.ai/user-upload-image/5_generated/9719eb02-7c78-4a28-8ef5-b73657d85d21" 
+                     alt="Live Transactions" 
+                     class="mx-auto rounded-2xl shadow-2xl max-w-4xl w-full mb-8">
+            </div>
+
+            <div class="bg-gray-50 rounded-2xl p-8">
+                <div class="space-y-4" id="live-transactions">
+                    <!-- Live transactions will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Reviews -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    ⭐ Trusted by Millions
+                </h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    See what our users are saying about OkWow
+                </p>
+                <img src="https://cdn1.genspark.ai/user-upload-image/5_generated/81803cd0-8297-469c-8b54-48ff1611c9c7" 
+                     alt="Customer Reviews" 
+                     class="mx-auto rounded-2xl shadow-2xl max-w-4xl w-full mb-8">
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover-scale">
+                    <div class="text-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face&auto=format" 
+                             alt="Customer" 
+                             class="w-20 h-20 rounded-full mx-auto mb-4">
+                        <div class="star-rating text-2xl mb-2">⭐⭐⭐⭐⭐</div>
+                        <h4 class="font-bold text-gray-800">Sarah Johnson</h4>
+                        <p class="text-sm text-gray-600">Verified User</p>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "I couldn't believe it when I received $750 directly to my Cash App! OkWow is absolutely legit and fast!"
+                    </p>
+                    <div class="mt-4 text-sm text-green-500 font-semibold">
+                        ✓ Verified Purchase - $750 Received
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover-scale">
+                    <div class="text-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&auto=format" 
+                             alt="Customer" 
+                             class="w-20 h-20 rounded-full mx-auto mb-4">
+                        <div class="star-rating text-2xl mb-2">⭐⭐⭐⭐⭐</div>
+                        <h4 class="font-bold text-gray-800">Michael Chen</h4>
+                        <p class="text-sm text-gray-600">Verified User</p>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Got my $1000 reward in just 2 hours! The process was super easy and customer support was amazing."
+                    </p>
+                    <div class="mt-4 text-sm text-green-500 font-semibold">
+                        ✓ Verified Purchase - $1000 Received
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover-scale">
+                    <div class="text-center mb-6">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face&auto=format" 
+                             alt="Customer" 
+                             class="w-20 h-20 rounded-full mx-auto mb-4">
+                        <div class="star-rating text-2xl mb-2">⭐⭐⭐⭐⭐</div>
+                        <h4 class="font-bold text-gray-800">Emma Rodriguez</h4>
+                        <p class="text-sm text-gray-600">Verified User</p>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "The Royal Cruise package was incredible! OkWow delivered exactly what they promised. Highly recommended!"
+                    </p>
+                    <div class="mt-4 text-sm text-green-500 font-semibold">
+                        ✓ Verified Purchase - Cruise Package Received
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <div class="bg-white rounded-2xl shadow-lg p-8 inline-block">
+                    <div class="flex items-center justify-center space-x-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-500">4.9/5</div>
+                            <div class="text-sm text-gray-600">Average Rating</div>
+                            <div class="star-rating text-lg">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-500">50K+</div>
+                            <div class="text-sm text-gray-600">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-500">99.2%</div>
+                            <div class="text-sm text-gray-600">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-16 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-bold text-white mb-6">
+                🚀 Don't Miss Out!
+            </h2>
+            <p class="text-2xl text-white mb-8">
+                Join thousands of users claiming their rewards right now!
+            </p>
+            
+            <div class="bg-white rounded-2xl p-8 mb-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div>
+                        <div class="text-2xl font-bold text-green-500" id="live-users">12,847</div>
+                        <div class="text-sm text-gray-600">Users Online</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-blue-500" id="live-claims">3,429</div>
+                        <div class="text-sm text-gray-600">Claims Today</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-purple-500" id="live-amount">$847K</div>
+                        <div class="text-sm text-gray-600">Paid Today</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-orange-500 live-indicator">LIVE</div>
+                        <div class="text-sm text-gray-600">Real Time</div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="https://usinstitute.netlify.app/" 
+               class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-6 px-12 rounded-full text-2xl inline-block transition duration-300 pulse-animation glow">
+                🎯 START CLAIMING NOW!
+            </a>
+            
+            <div class="mt-6 text-white">
+                <p class="text-lg">⚡ Limited time offer - Act fast!</p>
+                <p class="text-sm">✅ 100% Secure & Verified Platform</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">
+                    <i class="fas fa-coins mr-2"></i>OkWow
+                </h3>
+                <p class="text-gray-400 mb-6">
+                    Your trusted platform for cash rewards and prizes
+                </p>
+                <div class="flex justify-center space-x-6 text-2xl">
+                    <i class="fab fa-facebook hover:text-blue-500 cursor-pointer"></i>
+                    <i class="fab fa-twitter hover:text-blue-400 cursor-pointer"></i>
+                    <i class="fab fa-instagram hover:text-pink-500 cursor-pointer"></i>
+                    <i class="fab fa-youtube hover:text-red-500 cursor-pointer"></i>
+                </div>
+                <div class="mt-8 text-sm text-gray-500">
+                    <p>&copy; 2024 OkWow. All rights reserved.</p>
+                    <p class="mt-2">🔒 Secure Platform | ✅ SSL Protected | 🛡️ Privacy Guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const hours = document.getElementById('hours');
+            const minutes = document.getElementById('minutes');
+            const seconds = document.getElementById('seconds');
+            
+            let h = parseInt(hours.textContent);
+            let m = parseInt(minutes.textContent);
+            let s = parseInt(seconds.textContent);
+            
+            s--;
+            if (s < 0) {
+                s = 59;
+                m--;
+                if (m < 0) {
+                    m = 59;
+                    h--;
+                    if (h < 0) {
+                        h = 23;
+                    }
+                }
+            }
+            
+            hours.textContent = h.toString().padStart(2, '0');
+            minutes.textContent = m.toString().padStart(2, '0');
+            seconds.textContent = s.toString().padStart(2, '0');
+        }
+        
+        setInterval(updateCountdown, 1000);
+
+        // Live Transaction Generator
+        const names = ['John D.', 'Sarah M.', 'Mike R.', 'Emma L.', 'David K.', 'Lisa P.', 'Alex T.', 'Maria G.'];
+        const amounts = ['$650', '$750', '$850', '$1000', '$100'];
+        const locations = ['New York', 'California', 'Texas', 'Florida', 'Illinois', 'Ohio', 'Georgia', 'Pennsylvania'];
+        
+        function addLiveTransaction() {
+            const container = document.getElementById('live-transactions');
+            const name = names[Math.floor(Math.random() * names.length)];
+            const amount = amounts[Math.floor(Math.random() * amounts.length)];
+            const location = locations[Math.floor(Math.random() * locations.length)];
+            const time = new Date().toLocaleTimeString();
+            
+            const transaction = document.createElement('div');
+            transaction.className = 'transaction-item bg-white rounded-lg p-4 flex items-center justify-between shadow-sm border-l-4 border-green-500';
+            transaction.innerHTML = `
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                        <i class="fas fa-check text-green-500"></i>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-gray-800">${name} from ${location}</div>
+                        <div class="text-sm text-gray-600">Just claimed ${amount} reward</div>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <div class="text-green-500 font-bold">${amount}</div>
+                    <div class="text-xs text-gray-500">${time}</div>
+                </div>
+            `;
+            
+            container.insertBefore(transaction, container.firstChild);
+            
+            // Remove old transactions (keep only 8)
+            while (container.children.length > 8) {
+                container.removeChild(container.lastChild);
+            }
+        }
+        
+        // Add initial transactions
+        for (let i = 0; i < 6; i++) {
+            setTimeout(() => addLiveTransaction(), i * 500);
+        }
+        
+        // Continue adding transactions
+        setInterval(addLiveTransaction, 3000);
+
+        // Live Counter Updates
+        function updateLiveCounters() {
+            const userCount = document.getElementById('live-users');
+            const claimCount = document.getElementById('live-claims');
+            const amountCount = document.getElementById('live-amount');
+            
+            // Random increments
+            const currentUsers = parseInt(userCount.textContent.replace(',', ''));
+            const currentClaims = parseInt(claimCount.textContent.replace(',', ''));
+            const currentAmount = parseInt(amountCount.textContent.replace('$', '').replace('K', ''));
+            
+            userCount.textContent = (currentUsers + Math.floor(Math.random() * 5) + 1).toLocaleString();
+            claimCount.textContent = (currentClaims + Math.floor(Math.random() * 3) + 1).toLocaleString();
+            amountCount.textContent = '$' + (currentAmount + Math.floor(Math.random() * 2) + 1) + 'K';
+        }
+        
+        setInterval(updateLiveCounters, 5000);
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('slide-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.hover-scale').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
